@@ -24,13 +24,12 @@
       "tag": "美化",
       "desc": "基于酱菜通原生UI美化；目前自带6款主题，适配深色浅色模式，可自行预览切换。",
       "ver": "1.0.0",
-      "code": 3,
+      "code": 1,
       "file": "plugins/jct-beautify/1.0.0.js",
-      "size": 950064,
-      "sha256": "5500cb82e9ef0d8243355dd398d1f345baae3bac9c1f1c0e61c35f5cb2ebccb6",
+      "size": 932044,
+      "sha256": "5236829960d6975b0182c20944dae06aa7e5118126606168ea67b7af07ef34e1",
       "by": "王小明",
       "at": "2026-11-29",
-      "role": "作者",
       "shots": [
         "plugins/jct-beautify/shot-1.png",
         "plugins/jct-beautify/shot-2.png"
